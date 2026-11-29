@@ -52,7 +52,7 @@ Can you figure out how these connect?
 1. **Exported Debug Activity:** Leaks a ContentProvider URI and a debug token.
 2. **SQL Injection:** The ContentProvider allows dumping the encrypted ciphertext from the database.
 3. **Insecure Logging:** The AES Initialization Vector (IV) is leaked to Logcat.
-4. **Insecure Data Storage:** The first half of the encryption key is stored in plaintext SharedPreferences.
+4. **Insecure Data Storage:** exposing key in palintext.
 5. **Native Secret:** The second half of the encryption key is hardcoded in a C++ `.so` library.
 
 ## 🛡️ Full Vulnerability Index (13 Total)
