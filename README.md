@@ -1,11 +1,4 @@
 # null — Android Exploit Chain CTF
-
-[![Download APK](https://img.shields.io/badge/Download-APK-brightgreen)](https://github.com/ArjOps/null-android-lab/releases/download/v1.0.0/null.apk)
-
-**WARNING:** This application is intentionally vulnerable. Run it only in an isolated Android Emulator (API 30+). Do not install it on your primary device.
-
-* **App Name:** `null`
-* **Package Name:** `com.nullx.app`
   
 [![Download APK](https://img.shields.io/badge/Download-APK-brightgreen)](https://github.com/ArjOps/null-android-lab/releases/download/v1.0.0/null.apk)
 
