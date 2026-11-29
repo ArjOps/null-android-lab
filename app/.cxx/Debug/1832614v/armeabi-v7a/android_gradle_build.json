@@ -1,0 +1,38 @@
+{
+  "buildFiles": [
+    "/home/kali/GithubP/null_app/app/src/main/cpp/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/home/kali/Android/Sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/home/kali/GithubP/null_app/app/.cxx/Debug/1832614v/armeabi-v7a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/home/kali/Android/Sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/home/kali/GithubP/null_app/app/.cxx/Debug/1832614v/armeabi-v7a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "nullapp::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "armeabi-v7a",
+      "artifactName": "nullapp",
+      "output": "/home/kali/GithubP/null_app/app/build/intermediates/cxx/Debug/1832614v/obj/armeabi-v7a/libnullapp.so",
+      "runtimeFiles": []
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/home/kali/Android/Sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/linux-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/home/kali/Android/Sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

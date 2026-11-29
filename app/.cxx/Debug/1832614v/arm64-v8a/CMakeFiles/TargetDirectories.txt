@@ -1,0 +1,3 @@
+/home/kali/GithubP/null_app/app/.cxx/Debug/1832614v/arm64-v8a/CMakeFiles/nullapp.dir
+/home/kali/GithubP/null_app/app/.cxx/Debug/1832614v/arm64-v8a/CMakeFiles/edit_cache.dir
+/home/kali/GithubP/null_app/app/.cxx/Debug/1832614v/arm64-v8a/CMakeFiles/rebuild_cache.dir

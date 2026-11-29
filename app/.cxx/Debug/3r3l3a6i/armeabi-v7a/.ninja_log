@@ -1,0 +1,3 @@
+# ninja log v5
+0	220	1795950676645304986	CMakeFiles/nullapp.dir/native-lib.cpp.o	4536b01d315ec6cc
+220	256	1795950676685304091	/home/kali/GithubP/null_app/app/build/intermediates/cxx/Debug/3r3l3a6i/obj/armeabi-v7a/libnullapp.so	68f7c49871559aee

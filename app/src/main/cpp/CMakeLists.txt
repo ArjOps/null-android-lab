@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(nullapp)
+add_library(nullapp SHARED native-lib.cpp)
+find_library(log-lib log)
+target_link_libraries(nullapp ${log-lib})

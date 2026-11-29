@@ -1,0 +1,16 @@
+# ninja log v5
+0	218	1795947958224349264	CMakeFiles/nullapp.dir/native-lib.cpp.o	fbee0f788bc55f9b
+219	252	1795947958260353662	/home/kali/GithubP/null_app/app/build/intermediates/cxx/Debug/1832614v/obj/x86_64/libnullapp.so	14c38170a26fa1b0
+0	4	0	clean	2f5daa0cf86c59c8
+0	2	0	clean	2f5daa0cf86c59c8
+0	2	0	clean	2f5daa0cf86c59c8
+0	1	0	clean	2f5daa0cf86c59c8
+1	207	1795949293677082550	CMakeFiles/nullapp.dir/native-lib.cpp.o	fbee0f788bc55f9b
+207	249	1795949293713082720	/home/kali/GithubP/null_app/app/build/intermediates/cxx/Debug/1832614v/obj/x86_64/libnullapp.so	14c38170a26fa1b0
+0	2	0	clean	2f5daa0cf86c59c8
+3	251	1795950087481482861	CMakeFiles/nullapp.dir/native-lib.cpp.o	fbee0f788bc55f9b
+251	292	1795950087521482134	/home/kali/GithubP/null_app/app/build/intermediates/cxx/Debug/1832614v/obj/x86_64/libnullapp.so	14c38170a26fa1b0
+0	2	0	clean	2f5daa0cf86c59c8
+0	1	0	clean	2f5daa0cf86c59c8
+1	242	1795950428170726555	CMakeFiles/nullapp.dir/native-lib.cpp.o	fbee0f788bc55f9b
+242	306	1795950428238725116	/home/kali/GithubP/null_app/app/build/intermediates/cxx/Debug/1832614v/obj/x86_64/libnullapp.so	14c38170a26fa1b0
